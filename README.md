@@ -13,13 +13,13 @@ Groq AI API
 Membres du projet:
 
 
-Ranim
+arij
 
 
 Tasnim
 
 
-Arij
+Ranim
 
 
 
